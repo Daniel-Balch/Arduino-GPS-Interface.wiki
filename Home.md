@@ -1,3 +1,4 @@
+See the code and README for this project [here](https://github.com/Daniel-Balch/Arduino-GPS-Interface).
 # Arduino GPS Display Interface Project
 ___
 ### Original Proposal
